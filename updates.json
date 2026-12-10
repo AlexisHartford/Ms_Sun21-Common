@@ -1,0 +1,66 @@
+{
+    "commonLatest": "1.1.1",
+    "commonChanges": "",
+    "products": [
+        {
+            "id": "-mlf38_fIfNB63vrvikzRQ==",
+            "package": "com.mssun21.admintablet",
+            "name": "Admin Tablet",
+            "latest": "1.1.0",
+            "released": "2026-12-10",
+            "changes": "",
+            "download": "",
+            "file": "AdminTablet"
+        },
+        {
+            "id": "aNr0HaGYK8LkmU-3WhbNhA==",
+            "package": "com.mssun21.bouncertablet",
+            "name": "Bouncer Tablet",
+            "latest": "1.1.0",
+            "released": "2026-12-10",
+            "changes": "",
+            "download": "",
+            "file": "BouncerTablet"
+        },
+        {
+            "id": "vuC_a9LbETTxGSB1eIH2sg==",
+            "package": "com.mssun21.keypad",
+            "name": "Keypad",
+            "latest": "1.0.0",
+            "released": "2026-12-10",
+            "changes": "",
+            "download": "",
+            "file": "Keypad"
+        },
+        {
+            "id": "fdaTdHxqlADAQ1TIudpCZw==",
+            "package": "com.mssun21.openstageboard",
+            "name": "Open Stage Board",
+            "latest": "1.0.1",
+            "released": "2026-12-10",
+            "changes": "",
+            "download": "",
+            "file": "OpenStageBoard"
+        },
+        {
+            "id": "G2q2SKvHJc56o7MsZe2Fow==",
+            "package": "com.mssun21.partnersboard",
+            "name": "Partners Board",
+            "latest": "1.0.1",
+            "released": "2026-12-10",
+            "changes": "",
+            "download": "",
+            "file": "PartnersBoard"
+        },
+        {
+            "id": "hflnXIaMeanBz7Ag8cB2dQ==",
+            "package": "com.mssun21.staffdancecounter",
+            "name": "Staff Dance Counter",
+            "latest": "1.0.3",
+            "released": "2026-12-10",
+            "changes": "",
+            "download": "",
+            "file": "StaffDanceCounter"
+        }
+    ]
+}
