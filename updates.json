@@ -1,5 +1,5 @@
 {
-    "commonLatest": "1.1.1",
+    "commonLatest": "1.1.2",
     "commonChanges": "",
     "products": [
         {
@@ -7,9 +7,9 @@
             "package": "com.mssun21.admintablet",
             "name": "Admin Tablet",
             "latest": "1.1.0",
-            "released": "2026-12-11",
+            "released": "2026-12-10",
             "changes": "",
-            "download": "",
+            "download": "https://mssun21.gumroad.com/l/AdminTablet",
             "file": "AdminTablet"
         },
         {
@@ -19,7 +19,7 @@
             "latest": "1.1.0",
             "released": "2026-12-10",
             "changes": "",
-            "download": "",
+            "download": "https://mssun21.gumroad.com/l/BouncerTablet",
             "file": "BouncerTablet"
         },
         {
@@ -29,7 +29,7 @@
             "latest": "1.0.0",
             "released": "2026-12-10",
             "changes": "",
-            "download": "",
+            "download": "https://mssun21.gumroad.com/l/Keypad",
             "file": "Keypad"
         },
         {
@@ -39,7 +39,7 @@
             "latest": "1.0.1",
             "released": "2026-12-10",
             "changes": "",
-            "download": "",
+            "download": "https://mssun21.gumroad.com/l/OpenSatge",
             "file": "OpenStageBoard"
         },
         {
@@ -49,7 +49,7 @@
             "latest": "1.0.1",
             "released": "2026-12-10",
             "changes": "",
-            "download": "",
+            "download": "https://mssun21.gumroad.com/l/PartnersBoard",
             "file": "PartnersBoard"
         },
         {
@@ -59,7 +59,7 @@
             "latest": "1.0.3",
             "released": "2026-12-10",
             "changes": "",
-            "download": "",
+            "download": "https://mssun21.gumroad.com/l/Club-Dance-Counter",
             "file": "StaffDanceCounter"
         }
     ]
